@@ -1,0 +1,103 @@
+{
+  "name": "SuppFig_15",
+  "out": "supplementary",
+  "gap_mm": 1.5,
+  "rows": [
+    [
+      {
+        "letter": "a",
+        "stem": "SuppFig_15a",
+        "script": "render_supp15.R",
+        "x": 0.0,
+        "dy": 0.0,
+        "w": 124.0,
+        "h": 28.0
+      },
+      {
+        "letter": "b",
+        "stem": "SuppFig_15b",
+        "script": "render_supp15.R",
+        "x": 0.0,
+        "dy": 29.5,
+        "w": 124.0,
+        "h": 36.5
+      },
+      {
+        "letter": "c",
+        "stem": "SuppFig_15c",
+        "script": "render_supp15.R",
+        "x": 125.5,
+        "dy": 0.0,
+        "w": 54.5,
+        "h": 66.0
+      }
+    ],
+    [
+      {
+        "letter": "d",
+        "stem": "SuppFig_15d",
+        "script": "render_supp15.R",
+        "x": 0.0,
+        "dy": 0.0,
+        "w": 60.0,
+        "h": 54.0
+      },
+      {
+        "letter": "e",
+        "stem": "SuppFig_15e",
+        "script": "render_supp15.R",
+        "x": 61.5,
+        "dy": 0.0,
+        "w": 58.0,
+        "h": 44.0
+      },
+      {
+        "letter": "f",
+        "stem": "SuppFig_15f",
+        "script": "render_supp15.R",
+        "x": 121.0,
+        "dy": 0.0,
+        "w": 59.0,
+        "h": 50.0
+      },
+      {
+        "letter": "g",
+        "stem": "SuppFig_15g",
+        "script": "render_supp15.R",
+        "x": 0.0,
+        "dy": 55.5,
+        "w": 60.0,
+        "h": 32.5
+      },
+      {
+        "letter": "h",
+        "stem": "SuppFig_15h",
+        "script": "render_supp15.R",
+        "x": 61.5,
+        "dy": 45.5,
+        "w": 58.0,
+        "h": 42.5
+      },
+      {
+        "letter": "i",
+        "stem": "SuppFig_15i",
+        "script": "render_supp15.R",
+        "x": 121.0,
+        "dy": 51.5,
+        "w": 59.0,
+        "h": 36.5
+      }
+    ],
+    [
+      {
+        "letter": "j",
+        "stem": "SuppFig_15j",
+        "script": "render_supp15.R",
+        "x": 0.0,
+        "dy": 0.0,
+        "w": 180.0,
+        "h": 40.0
+      }
+    ]
+  ]
+}

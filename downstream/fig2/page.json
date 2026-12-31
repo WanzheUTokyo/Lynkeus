@@ -1,0 +1,22 @@
+{
+ "name": "Fig2",
+ "gap_mm": 1.5,
+ "rows": [
+  [
+   {"letter": "a", "stem": "Fig2a", "script": "render_fig2_acdf.R", "x": 0.0, "dy": 0.0, "w": 87.0, "h": 69.5},
+   {"letter": "b", "stem": "Fig2b", "script": "render_fig2_beg.R", "x": 88.5, "dy": 0.0, "w": 91.5, "h": 69.5}
+  ],
+  [
+   {"letter": "c", "stem": "Fig2c", "script": "render_fig2_acdf.R", "x": 0.0, "dy": 0.0, "w": 124.0, "h": 39.5},
+   {"letter": "d", "stem": "Fig2d", "script": "render_fig2_acdf.R", "x": 0.0, "dy": 41.0, "w": 50.5, "h": 34.0},
+   {"letter": "e", "stem": "Fig2e", "script": "render_fig2_beg.R", "x": 125.5, "dy": 0.0, "w": 54.5, "h": 75.0},
+   {"letter": "f", "stem": "Fig2f", "script": "render_fig2_acdf.R", "x": 52.0, "dy": 41.0, "w": 72.0, "h": 34.0}
+  ],
+  [
+   {"letter": "g", "stem": "Fig2g", "script": "render_fig2_beg.R", "x": 0.0, "dy": 0.0, "w": 180.0, "h": 56.0}
+  ],
+  [
+   {"letter": "h", "stem": "Fig2h", "script": "render_fig2_h.R", "x": 0.0, "dy": 0.0, "w": 180.0, "h": 40.7}
+  ]
+ ]
+}

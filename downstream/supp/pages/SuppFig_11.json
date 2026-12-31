@@ -1,0 +1,131 @@
+{
+  "name": "SuppFig_11",
+  "out": "supplementary",
+  "gap_mm": 1.5,
+  "rows": [
+    [
+      {
+        "letter": "a",
+        "stem": "SuppFig_11a",
+        "script": "render_lineage.R",
+        "slot": "umap",
+        "x": 0,
+        "dy": 0,
+        "w": 78,
+        "h": 86
+      },
+      {
+        "letter": "b",
+        "stem": "SuppFig_11b",
+        "script": "render_lineage.R",
+        "slot": "alluvial",
+        "x": 79.5,
+        "dy": 0,
+        "w": 51,
+        "h": 44
+      },
+      {
+        "letter": "c",
+        "stem": "SuppFig_11c",
+        "script": "render_lineage.R",
+        "slot": "markers",
+        "x": 132,
+        "dy": 0,
+        "w": 48,
+        "h": 86
+      },
+      {
+        "letter": "d",
+        "stem": "SuppFig_11d",
+        "script": "render_lineage.R",
+        "slot": "ridges",
+        "x": 79.5,
+        "dy": 45.5,
+        "w": 51,
+        "h": 40.5
+      }
+    ],
+    [
+      {
+        "letter": "e",
+        "stem": "SuppFig_11e",
+        "script": "render_lineage.R",
+        "slot": "heldout",
+        "x": 0,
+        "dy": 0,
+        "w": 63.5,
+        "h": 53
+      },
+      {
+        "letter": "f",
+        "stem": "SuppFig_11f",
+        "script": "render_lineage.R",
+        "slot": "regulons",
+        "x": 65,
+        "dy": 0,
+        "w": 65.5,
+        "h": 62
+      },
+      {
+        "letter": "g",
+        "stem": "SuppFig_11g",
+        "script": "render_lineage.R",
+        "slot": "volcano",
+        "x": 132,
+        "dy": 0,
+        "w": 48,
+        "h": 78
+      },
+      {
+        "letter": "h",
+        "stem": "SuppFig_11h",
+        "script": "render_lineage.R",
+        "slot": "replication",
+        "x": 0,
+        "dy": 54.5,
+        "w": 63.5,
+        "h": 58
+      },
+      {
+        "letter": "i",
+        "stem": "SuppFig_11i",
+        "script": "render_lineage.R",
+        "slot": "dose",
+        "x": 65,
+        "dy": 63.5,
+        "w": 65.5,
+        "h": 40
+      },
+      {
+        "letter": "j",
+        "stem": "SuppFig_11j",
+        "script": "render_lineage.R",
+        "slot": "age",
+        "x": 132,
+        "dy": 79.5,
+        "w": 48,
+        "h": 77
+      },
+      {
+        "letter": "k",
+        "stem": "SuppFig_11k",
+        "script": "render_lineage.R",
+        "slot": "typecontrast",
+        "x": 0,
+        "dy": 114,
+        "w": 63.5,
+        "h": 42.5
+      },
+      {
+        "letter": "l",
+        "stem": "SuppFig_11l",
+        "script": "render_lineage.R",
+        "slot": "network",
+        "x": 65,
+        "dy": 105,
+        "w": 65.5,
+        "h": 51.5
+      }
+    ]
+  ]
+}

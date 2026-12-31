@@ -1,0 +1,16 @@
+{
+ "name": "Fig1",
+ "gap_mm": 1.5,
+ "rows": [
+  [
+   {"letter": "a", "stem": "Fig1a", "script": null, "x": 0.0, "dy": 0.0, "w": 180.0, "h": 123.82}
+  ],
+  [
+   {"letter": "b", "stem": "Fig1b", "script": "render_fig1_bf.R", "x": 0.0, "dy": 0.0, "w": 86.5, "h": 69.5},
+   {"letter": "c", "stem": "Fig1c", "script": "render_fig1_cde.R", "x": 88.0, "dy": 0.0, "w": 92.0, "h": 69.5},
+   {"letter": "d", "stem": "Fig1d", "script": "render_fig1_cde.R", "x": 0.0, "dy": 71.0, "w": 60.0, "h": 49.6},
+   {"letter": "e", "stem": "Fig1e", "script": "render_fig1_cde.R", "x": 61.5, "dy": 71.0, "w": 54.0, "h": 49.6},
+   {"letter": "f", "stem": "Fig1f", "script": "render_fig1_bf.R", "x": 117.0, "dy": 71.0, "w": 63.0, "h": 49.6}
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Fig7",
+ "gap_mm": 1.5,
+ "rows": [
+  [
+   {"letter": "a", "stem": "Fig7a", "script": "render_fig7.R", "x": 0.0, "dy": 0.0, "w": 98.5, "h": 46.0},
+   {"letter": "b", "stem": "Fig7b", "script": "render_fig7.R", "x": 100.0, "dy": 0.0, "w": 80.0, "h": 82.0},
+   {"letter": "c", "stem": "Fig7c", "script": "render_fig7.R", "x": 0.0, "dy": 47.5, "w": 98.5, "h": 34.5}
+  ],
+  [
+   {"letter": "d", "stem": "Fig7d", "script": "render_fig7.R", "x": 0.0, "dy": 0.0, "w": 106.5, "h": 78.0},
+   {"letter": "e", "stem": "Fig7e", "script": "render_fig7.R", "x": 108.0, "dy": 0.0, "w": 72.0, "h": 78.0}
+  ],
+  [
+   {"letter": "f", "stem": "Fig7f", "script": "render_fig7.R", "x": 0.0, "dy": 0.0, "w": 60.0, "h": 78.0},
+   {"letter": "g", "stem": "Fig7g", "script": "render_fig7.R", "x": 61.5, "dy": 0.0, "w": 50.0, "h": 78.0},
+   {"letter": "h", "stem": "Fig7h", "script": "render_fig7_h.R", "x": 113.0, "dy": 0.0, "w": 67.0, "h": 78.0}
+  ]
+ ]
+}

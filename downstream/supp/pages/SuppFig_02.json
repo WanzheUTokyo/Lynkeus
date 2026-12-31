@@ -1,0 +1,45 @@
+{
+  "name": "SuppFig_02",
+  "out": "supplementary",
+  "gap_mm": 1.5,
+  "rows": [
+    [
+      {
+        "letter": "a",
+        "stem": "SuppFig_02a",
+        "script": "render_supp02.R",
+        "x": 0,
+        "dy": 0.0,
+        "w": 128.0,
+        "h": 40.0
+      },
+      {
+        "letter": "b",
+        "stem": "SuppFig_02b",
+        "script": "render_supp02.R",
+        "x": 129.5,
+        "dy": 0.0,
+        "w": 50.5,
+        "h": 54.0
+      },
+      {
+        "letter": "c",
+        "stem": "SuppFig_02c",
+        "script": "render_supp02.R",
+        "x": 0,
+        "dy": 41.5,
+        "w": 128.0,
+        "h": 84.0
+      },
+      {
+        "letter": "d",
+        "stem": "SuppFig_02d",
+        "script": "render_supp02.R",
+        "x": 129.5,
+        "dy": 55.5,
+        "w": 50.5,
+        "h": 70.0
+      }
+    ]
+  ]
+}

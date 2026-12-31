@@ -1,0 +1,85 @@
+{
+  "name": "SuppFig_04",
+  "out": "supplementary",
+  "gap_mm": 1.5,
+  "rows": [
+    [
+      {
+        "letter": "a",
+        "stem": "SuppFig_04a",
+        "script": "render_supp04.R",
+        "x": 0,
+        "dy": 0.0,
+        "w": 180.0,
+        "h": 72.0
+      }
+    ],
+    [
+      {
+        "letter": "b",
+        "stem": "SuppFig_04b",
+        "script": "render_supp04.R",
+        "x": 0,
+        "dy": 0.0,
+        "w": 100.0,
+        "h": 66.0
+      },
+      {
+        "letter": "c",
+        "stem": "SuppFig_04c",
+        "script": "render_supp04.R",
+        "x": 101.5,
+        "dy": 0.0,
+        "w": 36.0,
+        "h": 66.0
+      },
+      {
+        "letter": "d",
+        "stem": "SuppFig_04d",
+        "script": "render_supp04.R",
+        "x": 139.0,
+        "dy": 0.0,
+        "w": 41.0,
+        "h": 32.0
+      },
+      {
+        "letter": "e",
+        "stem": "SuppFig_04e",
+        "script": "render_supp04.R",
+        "x": 139.0,
+        "dy": 33.5,
+        "w": 41.0,
+        "h": 32.5
+      }
+    ],
+    [
+      {
+        "letter": "f",
+        "stem": "SuppFig_04f",
+        "script": "render_supp04.R",
+        "x": 0,
+        "dy": 0.0,
+        "w": 96.0,
+        "h": 52.0
+      },
+      {
+        "letter": "g",
+        "stem": "SuppFig_04g",
+        "script": "render_supp04.R",
+        "x": 0,
+        "dy": 53.5,
+        "w": 96.0,
+        "h": 40.5
+      },
+      {
+        "letter": "h",
+        "stem": "SuppFig_04h",
+        "script": "render_supp04.R",
+        "x": 97.5,
+        "dy": 0.0,
+        "w": 82.5,
+        "h": 94.0
+      }
+    ]
+  ]
+}

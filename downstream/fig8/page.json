@@ -1,0 +1,21 @@
+{
+ "name": "Fig8",
+ "gap_mm": 1.5,
+ "rows": [
+  [
+   {"letter": "a", "stem": "Fig8a", "script": "render_fig8_abcdef.R", "x": 0.0, "dy": 0.0, "w": 70.0, "h": 68.0},
+   {"letter": "b", "stem": "Fig8b", "script": "render_fig8_abcdef.R", "x": 71.5, "dy": 0.0, "w": 108.5, "h": 68.0}
+  ],
+  [
+   {"letter": "c", "stem": "Fig8c", "script": "render_fig8_abcdef.R", "x": 0.0, "dy": 0.0, "w": 120.0, "h": 46.0},
+   {"letter": "d", "stem": "Fig8d", "script": "render_fig8_abcdef.R", "x": 121.5, "dy": 0.0, "w": 58.5, "h": 56.0},
+   {"letter": "e", "stem": "Fig8e", "script": "render_fig8_abcdef.R", "x": 0.0, "dy": 47.5, "w": 44.0, "h": 50.0},
+   {"letter": "f", "stem": "Fig8f", "script": "render_fig8_abcdef.R", "x": 45.5, "dy": 47.5, "w": 74.5, "h": 58.0},
+   {"letter": "g", "stem": "Fig8g", "script": "render_fig8_ghijk.R", "x": 121.5, "dy": 57.5, "w": 58.5, "h": 50.0},
+   {"letter": "h", "stem": "Fig8h", "script": "render_fig8_ghijk.R", "x": 0.0, "dy": 99.0, "w": 44.0, "h": 66.0},
+   {"letter": "i", "stem": "Fig8i", "script": "render_fig8_ghijk.R", "x": 45.5, "dy": 107.0, "w": 36.5, "h": 58.0},
+   {"letter": "j", "stem": "Fig8j", "script": "render_fig8_ghijk.R", "x": 83.5, "dy": 107.0, "w": 36.5, "h": 58.0},
+   {"letter": "k", "stem": "Fig8k", "script": "render_fig8_ghijk.R", "x": 121.5, "dy": 109.0, "w": 58.5, "h": 56.0}
+  ]
+ ]
+}

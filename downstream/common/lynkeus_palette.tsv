@@ -1,0 +1,117 @@
+set	key	order	hex	label	group
+broad19	Rod	1	#3A6EA5	Rod	
+broad19	Cone	2	#D9894A	Cone	
+broad19	BC	3	#3E8E63	BC	
+broad19	AC	4	#C0504D	AC	
+broad19	HC	5	#8A6BB0	HC	
+broad19	RGC	6	#8C5A44	RGC	
+broad19	MG	7	#C77AA6	MG	
+broad19	Astrocyte	8	#8D8FA6	Astrocyte	
+broad19	Microglia	9	#8F9A3B	Microglia	
+broad19	RPE	10	#3AA3B5	RPE	
+broad19	CB_NPCE	11	#44AA99	CB NPCE	
+broad19	CB_PCE	12	#1F5F5B	CB PCE	
+broad19	Ciliary_Muscle	13	#882255	Ciliary muscle	
+broad19	Endothelium	14	#D98880	Endothelium	
+broad19	Fibroblast	15	#A9812A	Fibroblast	
+broad19	Immune Cell	16	#5B3E82	Immune cell	
+broad19	Melanocyte	17	#4B3B2F	Melanocyte	
+broad19	Pericyte	18	#D2B48C	Pericyte	
+broad19	Schwann Cell	19	#9DB4C0	Schwann cell	
+bc_pathway	Rod ON	1	#6A51A3	Rod ON	
+bc_pathway	ON cone	2	#2C7FB8	ON cone	
+bc_pathway	OFF cone	3	#C66C38	OFF cone	
+bc_type	RB	1	#5F4696	RB	Rod ON
+bc_type	DB4a	2	#3591D8	DB4a	ON cone
+bc_type	DB4b	3	#266E70	DB4b	ON cone
+bc_type	DB5	4	#7CCBC8	DB5	ON cone
+bc_type	DB6	5	#33A9C8	DB6	ON cone
+bc_type	IMB	6	#11395E	IMB	ON cone
+bc_type	GB	7	#B8C7E6	GB	ON cone
+bc_type	BB	8	#4A9F72	BB	ON cone
+bc_type	DB1	9	#FC938D	DB1	OFF cone
+bc_type	DB2	10	#7F3B22	DB2	OFF cone
+bc_type	DB3a	11	#F4C59B	DB3a	OFF cone
+bc_type	DB3b	12	#B79A45	DB3b	OFF cone
+bc_type	FMB	13	#A63D5A	FMB	OFF cone
+bc_type	OFFx	14	#8B7350	OFFx	OFF cone
+region	macula	1	#C8563B	Macula	
+region	periphery	2	#2F5D8A	Periphery	
+age_group	Young	1	#288B7A	Young	
+age_group	Older	2	#C8563B	Older	
+amd_condition	Healthy	1	#4E8F6B	Healthy	
+amd_condition	dAMD	2	#D7804D	dAMD	
+amd_condition	wAMD	3	#944654	wAMD	
+organoid_condition	Control	1	#2F5D8A	Control	
+organoid_condition	NR2E3_loss	2	#A62B2B	NR2E3 loss	
+organoid_condition	AAV_NR2E3	3	#D69A4D	AAV-NR2E3	
+direction	up	1	#A62B2B	Up	
+direction	down	2	#244C73	Down	
+direction	ns	3	#C8C8C8	Not significant	
+ramp_diverging	s1	1	#244C73		
+ramp_diverging	s2	2	#6EA3C8		
+ramp_diverging	s3	3	#F7F6F2		
+ramp_diverging	s4	4	#E3876D		
+ramp_diverging	s5	5	#A62B2B		
+ramp_expression	s1	1	#F6F8FA		
+ramp_expression	s2	2	#C9DCEB		
+ramp_expression	s3	3	#6D9EC1		
+ramp_expression	s4	4	#2F5D8A		
+ramp_expression	s5	5	#16324F		
+ramp_score	s1	1	#F3EEE6		
+ramp_score	s2	2	#E3BC7A		
+ramp_score	s3	3	#D67B47		
+ramp_score	s4	4	#AE3E2E		
+ramp_score	s5	5	#691D24		
+ramp_terrain	s1	1	#FFFFFF		
+ramp_terrain	s2	2	#DCEEF6		
+ramp_terrain	s3	3	#9FC9E2		
+ramp_terrain	s4	4	#5B9BD5		
+ramp_terrain	s5	5	#2C6FB0		
+ramp_terrain	s6	6	#1C3F77		
+ramp_terrain	s7	7	#241A52		
+ramp_terrain	s8	8	#581F46		
+ramp_terrain	s9	9	#80253A		
+ramp_terrain	s10	10	#A62B2B		
+age_bin	<40	1	#BCDED6	<40	
+age_bin	40-64	2	#79B7A9	40–64	
+age_bin	65-79	3	#398F7E	65–79	
+age_bin	80+	4	#016557	80+	
+anterior_subtype	Fibroblast::JCT	1	#B85D43	JCT	Fibroblast
+anterior_subtype	Fibroblast::BeamA	2	#3B6B8C	Beam A	Fibroblast
+anterior_subtype	Fibroblast::BeamB	3	#86B560	Beam B	Fibroblast
+anterior_subtype	Fibroblast::CB_Fibro	4	#A9812A	CB fibroblast	Fibroblast
+anterior_subtype	Pericyte::Pericyte1	5	#D2B48C	Pericyte	Pericyte
+anterior_subtype	Ciliary_Muscle::Ciliary_Muscle	6	#882255	Ciliary muscle	Ciliary_Muscle
+anterior_subtype	CB_NPCE::CB_NPCE_1	7	#44AA99	CB NPCE 1	CB_NPCE
+anterior_subtype	CB_NPCE::CB_NPCE_2	8	#8FD0C3	CB NPCE 2	CB_NPCE
+anterior_subtype	CB_PCE::CB_PCE	9	#1F5F5B	CB PCE	CB_PCE
+anterior_subtype	Endothelium::Schlemm_Endothelium	10	#A64B5B	Schlemm endothelium	Endothelium
+anterior_subtype	Endothelium::Vascular_Endothelium	11	#D98880	Vascular endothelium	Endothelium
+anterior_subtype	Immune Cell::Macrophage	12	#5B3E82	Macrophage	Immune Cell
+anterior_subtype	Immune Cell::NK/T Cell	13	#8E72B8	NK/T cell	Immune Cell
+anterior_subtype	Immune Cell::B Cell	14	#2B1C50	B cell	Immune Cell
+anterior_subtype	Immune Cell::Mast Cell	15	#B9A6D6	Mast cell	Immune Cell
+anterior_subtype	Melanocyte::Uveal_Melanocyte	16	#4B3B2F	Uveal melanocyte	Melanocyte
+anterior_subtype	Schwann Cell::Schwann-my	17	#6F8996	Schwann, myelinating	Schwann Cell
+anterior_subtype	Schwann Cell::Schwann-nmy	18	#9DB4C0	Schwann, non-myelinating	Schwann Cell
+bc_programme	ON_BP_signalplex	1	#2C7FB8	ON signalplex	
+bc_programme	ON_BP_effector	2	#06D5E7	ON effector	
+bc_programme	OFF_BP_glutamate	3	#C66C38	OFF glutamate	
+bc_programme	oxidative_stress	4	#774658	Oxidative stress	
+subgroup16	S01	1	#306BA4	S01	
+subgroup16	S02	2	#C9BE48	S02	
+subgroup16	S03	3	#FC6C7A	S03	
+subgroup16	S04	4	#1A6C3A	S04	
+subgroup16	S05	5	#0CD0D5	S05	
+subgroup16	S06	6	#86530D	S06	
+subgroup16	S07	7	#973690	S07	
+subgroup16	S08	8	#BFB1FF	S08	
+subgroup16	S09	9	#F99951	S09	
+subgroup16	S10	10	#3EBC6D	S10	
+subgroup16	S11	11	#AF2D31	S11	
+subgroup16	S12	12	#2DAFFB	S12	
+subgroup16	S13	13	#3B8789	S13	
+subgroup16	S14	14	#87895F	S14	
+subgroup16	S15	15	#A17A9B	S15	
+subgroup16	S16	16	#AA7C67	S16	

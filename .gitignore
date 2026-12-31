@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+
+# model files (fetched with `lynkeus fetch`)
+weights/*
+!weights/README.md
+
+# input and output of the downstream scripts
+downstream/source_data/
+downstream/data/
+downstream/figures/
+examples/output/

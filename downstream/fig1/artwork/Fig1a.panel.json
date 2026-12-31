@@ -1,0 +1,12 @@
+{
+ "schema": "panel.v1",
+ "kind": "artwork",
+ "stem": "Fig1a",
+ "w_mm": 180.0,
+ "h_mm": 123.82,
+ "legend_boxes_mm": [],
+ "titles": [],
+ "rasterized_artists": [],
+ "raster_allowed": null,
+ "artwork_boxes_mm": [[0, 0, 180.0, 123.82]]
+}
